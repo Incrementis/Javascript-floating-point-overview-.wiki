@@ -23,7 +23,7 @@ The second half calculates some examples regarding the lack of accuracy of Float
 
 The reults could be displayed as shown in the picture below. 
 
-![Figure 2](https://github.com/Incrementis/Javascript-floating-point-overview-/blob/master/wiki_images/Figure2.jpg?raw=true) _**Figure 2:**_ After calculation
+![Figure 2](https://github.com/Incrementis/Javascript-floating-point-overview-/blob/master/wiki_images/Figure2.jpg?raw=true) _**After calculation**_
 
 The colored areas are just for a better readability in the wiki and are not part of the content. 
 
