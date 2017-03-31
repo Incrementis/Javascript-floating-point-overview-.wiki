@@ -15,7 +15,7 @@ Floating-point numbers lack accuracy to an extend, because of a performance trad
 Starting "**index.html**" in a web browser should show a content as seen below.
 
 ![Figure 1](https://github.com/Incrementis/Javascript-floating-point-overview-/blob/master/wiki_images/Figure1.JPG)
-_**Figure 1**_
+
 
 The first half of "Figure 1" gives the options to calculate user defined integer into bits and vice versa.
 The second half calculates some examples regarding the lack of accuracy of Floating-point number.
@@ -23,4 +23,3 @@ The second half calculates some examples regarding the lack of accuracy of Float
 The reults could be displayed as shown below.
 
 ![Figure 2](https://github.com/Incrementis/Javascript-floating-point-overview-/blob/master/wiki_images/Figure2.jpg?raw=true) 
-_**Figure 2**_
