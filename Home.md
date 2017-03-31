@@ -14,13 +14,17 @@ Floating-point numbers lack accuracy to an extend, because of a performance trad
 
 Starting "**index.html**" in a web browser should show a content as seen below.
 
-![Figure 1](https://github.com/Incrementis/Javascript-floating-point-overview-/blob/master/wiki_images/Figure1.JPG)
-_**Figure 1:**_ Before calculation
+![Figure 1](https://github.com/Incrementis/Javascript-floating-point-overview-/blob/master/wiki_images/Figure1.JPG)_**Figure 1:**_ Before calculation
 
 The first half of the picture above gives the options to calculate user defined integer into bits and vice versa.
+
 The second half calculates some examples regarding the lack of accuracy of Floating-point number.
 
-The reults could be displayed as shown in the picture below.
 
-![Figure 2](https://github.com/Incrementis/Javascript-floating-point-overview-/blob/master/wiki_images/Figure2.jpg?raw=true) 
-_**Figure 2:**_ After calculation
+The reults could be displayed as shown in the picture below. 
+
+![Figure 2](https://github.com/Incrementis/Javascript-floating-point-overview-/blob/master/wiki_images/Figure2.jpg?raw=true) _**Figure 2:**_ After calculation
+
+The colored areas are just for a better readability in the wiki and are not part of the content. 
+
+To use the project just download the files and execute "**index.html**". Note that all files should be placed in the same folder so that the function of the code is guaranteed.
