@@ -13,6 +13,8 @@ Floating-point numbers lack accuracy to an extend, because of a performance trad
 ## Content
 
 Starting "**index.html**" in a web browser should show a content as seen below.
+<br/>
+<br/>
 
 ![Figure 1](https://github.com/Incrementis/Javascript-floating-point-overview-/blob/master/wiki_images/Figure1.JPG)_**Before calculation**_
 
@@ -23,6 +25,8 @@ The second half calculates some examples regarding the lack of accuracy of Float
 
 
 The reults could be displayed as shown in the picture below. 
+<br/>
+<br/>
 
 ![Figure 2](https://github.com/Incrementis/Javascript-floating-point-overview-/blob/master/wiki_images/Figure2.jpg?raw=true) _**After calculation**_
 
