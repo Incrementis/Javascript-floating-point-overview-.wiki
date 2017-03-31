@@ -12,7 +12,7 @@ Floating-point numbers lack accuracy to an extend, because of a performance trad
 
 ## Content
 
-Starting "index.html" in a web browser should show a content as seen in "Figure 1".
+Starting "**index.html**" in a web browser should show a content as seen in "_**Figure 1**_".
 
 
 
