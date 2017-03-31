@@ -6,6 +6,6 @@ All numbers are _**doubles**_ and with them _**integers**_ can be represented pe
 
 Even though most arithmetic operations work with integers, real numbers, or a combination of the two, it is to say that the bitwise arithmetic operators work differently.
 
-If there is a bitwise operator e.g. between two numbers than the system changes them to 32-bit integers([big endian](https://en.wikipedia.org/wiki/Two%27s_complement), [two´s complement](https://en.wikipedia.org/wiki/Endianness)) by itself.
+If there is a bitwise operator e.g. between two numbers than the system changes them to 32-bit integers([two´s complement](https://en.wikipedia.org/wiki/Two%27s_complement), [big endian](https://en.wikipedia.org/wiki/Endianness)) by itself.
 
 STILL IN WORK!!!
