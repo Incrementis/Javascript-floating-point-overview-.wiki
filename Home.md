@@ -27,4 +27,4 @@ The reults could be displayed as shown in the picture below.
 
 The colored areas are just for a better readability in the wiki and are not part of the content. 
 
-To use the project just download the files and execute "**index.html**". Note that all files should be placed in the same folder so that the function of the code is guaranteed.
+To use the project just download the files and execute "**index.html**". Note that all files should be placed in the same folder so that the functionality of the code is guaranteed.
