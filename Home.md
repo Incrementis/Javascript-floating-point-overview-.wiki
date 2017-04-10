@@ -24,7 +24,7 @@ The first half of the picture above gives the options to calculate user defined 
 The second half calculates some examples regarding the lack of accuracy of Floating-point number.
 
 
-The reults could be displayed as shown in the picture below. 
+The results could be displayed as shown in the picture below. 
 <br/>
 <br/>
 
