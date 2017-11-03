@@ -1,5 +1,9 @@
 # Welcome to the Javascript-floating-point-overview- wiki!
 
+<sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
+
+***
+
 One interesting feature in JavaScript is that it has no several types of numeric data. It has only one and that is "**number**". This can be viewed with operator [_**typeof**_](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Operators/typeof). 
 
 All numbers are _**doubles**_ and with them _**integers**_ can be represented perfectly with up to 53 bits of precision.
