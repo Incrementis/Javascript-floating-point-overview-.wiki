@@ -2,6 +2,8 @@
 
 <sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
 
+[:arrow_backward: PREVIOUS PROJECT](https://github.com/Incrementis/Javascript-wrapping-strict-mode-/wiki)|
+[NEXT PROJECT  :arrow_forward: ](https://github.com/Incrementis/Javascript-overloaded-plus-operator-/wiki)
 ***
 
 One interesting feature in JavaScript is that it has no several types of numeric data. It has only one and that is "**number**". This can be viewed with operator [_**typeof**_](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Operators/typeof). 
